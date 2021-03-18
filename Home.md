@@ -1,5 +1,7 @@
-Welcome to the TestDocs wiki!
+# Equal Opportunity Schools Data Lake
 
-![](https://user-images.githubusercontent.com/64421257/109723866-4e98ed80-7b74-11eb-99c9-7e3594149192.png)
+Equal Opportunity Schools (EOS) is a non-profit organization working to ensure students of all backgrounds have equal access to America’s most academically intense high school programs, and particularly that low-income students and students of color have opportunities to succeed at the highest levels.
 
-![imagen](https://user-images.githubusercontent.com/64421257/109725018-23af9900-7b76-11eb-9fe4-35c768ee95a9.png)
+EOS needs a central data repository that will allow them to store structured and unstructured data such that it can be efficiently queried, enable analysis of survey data, and also be viewable by school personnel and sysadmins.
+
+This project is to create a scalable data lake solution for EOS using AWS services, providing them with the ability to harness more data from more sources, in less time, and empowering them to collaborate and analyze data in different ways leading to better, faster data analysis
