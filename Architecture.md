@@ -1,4 +1,3 @@
-# Architecture
 
 ## Data Lake Ingestion Process Diagram
 
