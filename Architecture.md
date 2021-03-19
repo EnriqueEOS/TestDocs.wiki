@@ -36,5 +36,3 @@ Notes:
 1. The last step in the ingestion process creates an SQS Message with the school_year and district_id value and get send to the corresponding queue.
 2. The message is picked up by a Lambda and gets processed, the goal is to make available the new ingestion data in Athena.
 3. Glue Python scripts use a language that is an extension of the PySpark Python dialect for extract, transform, and load (ETL) jobs.
-   * Delete the corresponding contents of the bucket partitions in S3 using the information of the message, to avoid duplicates.
-   * Filters the corresponding 
