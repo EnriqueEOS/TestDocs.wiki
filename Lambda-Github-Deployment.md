@@ -1,0 +1,1 @@
+We use GitHub as our code hosting platform for version control. We needed a way to automatically deploy code changes into our lambdas, when this changes got merged into the main branch of the project. https://blog.jakoblind.no/aws-lambda-github-actions/
