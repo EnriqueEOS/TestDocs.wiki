@@ -38,5 +38,8 @@ Notes:
 
 ## Portal User Updates
 
-Portal users have the option to update Students, Staffs, Tests and Courses using the Portal, this modifications take place in the portal DB, we need a way to communicate this changes to the Data Lake since it is our trusted data source. To achieve this we send a message to an SQS queue to reflect this changes into the DL.
+Portal users have the option to update Students, Staffs, Tests and Courses using the Portal, this modifications take place in the portal DB, we need a way to reflect this changes to the Data Lake since it is our trusted data source. To achieve this we send a message to an SQS queue to reflect this changes into the DL.
+
+
+![Data_Lake_V](https://user-images.githubusercontent.com/64421257/112363375-0b292f00-8c9b-11eb-80fe-92b4a30a1048.png)
 
