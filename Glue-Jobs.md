@@ -1,6 +1,6 @@
-As data grows queries into it become slower, to gain speed, we transform the data by storing it using one of the many optimized formats. We use an optimized storage in S3 buckets with Apache Parquet format.
-The Glue jobs use the RDS PG DB as data source and performs an ETL process to save the data as parquet files. Folders where data is stored on S3 are mapped to partitions. The partition of data give us some benefits, Athena leverages these partitions in order to retrieve the list of folders that contain relevant data for a query. When we need to update an particular school_id data we only update that particular school_id and the other ones are not modified, without partitions we would need to delete all the folders and create those again.
+We use an optimized storage in S3 buckets with Apache Parquet format.
+The Glue jobs use the RDS PG DB as data source and perform an ETL process to convert the data in parquet files. Folders where data is stored on S3 are mapped to partitions. This partition format give us some benefits, Athena leverages these partitions in order to retrieve the list of folders and optimize the queries.
 
-This is an example of folder partition for student_demographic_model in this case we use 3 partition levels, school_year, district_id and school_id, the glue job creates 20 parquet files under the last partition:
+This is an example of folder partition for student_demographic_model in this case we use 3 partition levels: `school_year` `district_id` and `school_id` the glue job creates 20 parquet files under the last partition folder.
 
 ![Data_Lake_Partition_Glue](https://user-images.githubusercontent.com/64421257/112684566-d0f59400-8e38-11eb-8836-d3111ac68971.png)
